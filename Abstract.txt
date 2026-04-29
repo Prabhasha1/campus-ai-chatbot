@@ -1,0 +1,76 @@
+Abstract	
+1	Introduction to Chatbots	
+1.1	What specifically a Chatbot is	
+1.2	How a Chatbot works	
+1.3	Benefits of a Chatbot	
+2	Identification of the problem and the solution	
+2.1	Problem in the real world	
+2.2	The proposed solution	
+3	Research	
+3.1	Natural Language Processing (NLP)	
+3.1.1	NLP tools and the concepts used	
+3.2	Machine learning	
+3.2.1	Machine learning tools and concepts used	
+3.3	Database	
+3.3.1	Database tools and concepts used	
+3.4	Interface	
+3.4.1	Front-end tools and concepts used	
+4	Key areas of the development process	
+4.1	Training concept followed	
+4.2	Integrating PorterStemmer (lemmatizing)	
+4.3	Using the small talk concept	
+4.4	Developing a random get response feature	
+4.5	Inserting and retrieving data from multiple formatted databases	
+4.6	Personalised responding	
+4.7	Database management	
+4.8	Self-learn from previous chat logs	
+4.9	Voice input	
+4.10	Getting the Open AI API	
+4.11	Google browsing feature	
+4.12	Connecting to the Google Callender	
+5	UML diagrams	
+5.1	State transition diagram	
+5.2	Class diagram	
+5.3	Sequence diagram	
+5.4	Architecture diagram	
+6	Algorithms	
+6.1	Flow charts	
+6.2	Decision trees	
+6.3	Pseudo codes	
+7	The chat bot	
+8	Back-end codes	
+8.1	app.py	
+8.2	chat.py	
+8.3	train.py	
+8.4	model.py	
+8.5	nltk_utils.py	
+8.6	fine_tune_distilbert.py	
+8.7	database_manager.py	
+8.8	Database.csv	
+8.9	Interation_logs.json	
+8.10	Intents.json	
+8.11	Readme.md	
+9	P.E.A.S Framework	
+9.1	Performance measures (P)	
+9.2	Environment (E)	
+9.3	Actuators (A)	
+9.4	Sensors (S)	
+10	AI Traits in the Chatbot	
+10.1	NLU & NLP	
+10.2	Context-aware responses	
+10.3	Dynamic knowledge base	
+10.4	Error Handling and Fallback Mechanisms	
+10.5	Personalized guidance	
+10.6	Voice input support	
+10.7	User interaction logging	
+10.8	Real-time response generation	
+10.9	Dark and light mode support	
+10.10	Scalability and modularity	
+10.11	Security and privacy	
+11	Test case	
+12	Challenges faced when creating the chatbot	
+13	Future enhancements	
+14	Personal contribution	
+Conclusion	
+References	
+Gantt chart on the completion of the assignment

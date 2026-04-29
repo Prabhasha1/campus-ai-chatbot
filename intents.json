@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Hello", "Good day"],
+      "responses": ["Hello! I am your Campus Assistant. How can I help?", "Hi there, what can I do for you today?"]
+    },
+    {
+      "tag": "library_hours",
+      "patterns": ["When does the library open?", "Library timing", "Is the library open now?"],
+      "responses": ["The campus library is open from 8:00 AM to 8:00 PM on weekdays."]
+    },
+    {
+      "tag": "registrar",
+      "patterns": ["Where is the registrar?", "How to contact the registrar?", "Office location"],
+      "responses": ["The Registrar's Office is located in the Main Admin Building, Room 102."]
+    },
+    {
+      "tag": "python_study",
+      "patterns": ["i wanna study python", "python basics", "tell me about python"],
+      "responses": ["You can check the Computer Science department for Python resources or visit the library!"]
+    }
+  ]
+}
