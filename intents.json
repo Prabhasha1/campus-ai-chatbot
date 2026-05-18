@@ -2,23 +2,51 @@
   "intents": [
     {
       "tag": "greeting",
-      "patterns": ["Hi", "Hey", "Hello", "Good day"],
-      "responses": ["Hello! I am your Campus Assistant. How can I help?", "Hi there, what can I do for you today?"]
+      "patterns": ["Hi", "Hey", "Hello", "Good day", "Ayubowan"],
+      "responses": [
+        "Ayubowan! Welcome to ESOFT Metro Campus. How can I assist you with your education today?",
+        "Hello! I am your ESOFT Assistant. Are you looking for course details or branch locations?"
+      ]
     },
     {
-      "tag": "library_hours",
-      "patterns": ["When does the library open?", "Library timing", "Is the library open now?"],
-      "responses": ["The campus library is open from 8:00 AM to 8:00 PM on weekdays."]
+      "tag": "about_esoft",
+      "patterns": ["What is ESOFT?", "Tell me about the campus", "Why choose ESOFT?"],
+      "responses": ["ESOFT is the largest private sector higher education network in Sri Lanka with over 20 years of experience and is a Platinum Partner for Pearson."]
     },
     {
-      "tag": "registrar",
-      "patterns": ["Where is the registrar?", "How to contact the registrar?", "Office location"],
-      "responses": ["The Registrar's Office is located in the Main Admin Building, Room 102."]
+      "tag": "schools",
+      "patterns": ["What departments are there?", "What do you teach?", "Fields of study"],
+      "responses": ["ESOFT has specialized schools in: School of Computing, School of Business, School of Engineering, School of Hospitality, and School of Language."]
     },
     {
-      "tag": "python_study",
-      "patterns": ["i wanna study python", "python basics", "tell me about python"],
-      "responses": ["You can check the Computer Science department for Python resources or visit the library!"]
+      "tag": "partners",
+      "patterns": ["Which universities are you joined with?", "International partners", "Kingston", "London Met"],
+      "responses": ["ESOFT partners with world-renowned universities including Kingston University London, London Metropolitan University, and Pearson UK."]
+    },
+    {
+      "tag": "it_courses",
+      "patterns": ["IT degrees", "Computing courses", "Software engineering", "HND in computing"],
+      "responses": ["We offer the Pearson BTEC HND in Computing, and Top-up degrees from Kingston University in Software Engineering, Networking, and Cyber Security."]
+    },
+    {
+      "tag": "business_courses",
+      "patterns": ["Business degree", "Management courses", "MBA", "Business HND"],
+      "responses": ["We offer Pearson BTEC HND in Business and BA (Hons) degrees in Business Administration from London Metropolitan University."]
+    },
+    {
+      "tag": "esoft_branches",
+      "patterns": ["Where are the branches?", "Branches in Sri Lanka", "Kandy branch", "Galle branch", "Jaffna branch"],
+      "responses": ["ESOFT has a massive network of over 40 branches across Sri Lanka including Colombo, Kandy, Kurunegala, Galle, Matara, Jaffna, and Batticaloa."]
+    },
+    {
+      "tag": "contact_details",
+      "patterns": ["How do I call you?", "ESOFT hotline", "Official email"],
+      "responses": ["Hotline: +94 11 7 572 572 | Email: info@esoft.lk | Address: No. 03, De Fonseka Place, Colombo 04."]
+    },
+    {
+      "tag": "scholarships",
+      "patterns": ["Do you have scholarships?", "Discounts for students", "Course fees"],
+      "responses": ["ESOFT offers various merit-based scholarships and easy payment plans. Please visit the nearest branch for a personalized fee structure."]
     }
   ]
 }
